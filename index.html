@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deivid Store CS2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="brand" href="#inicio" aria-label="Ir al inicio">
+                <img src="logo.jpeg" alt="Logo de Deivid Store">
+                <span>DEIVID STORE</span>
+            </a>
+
+            <div class="menu" aria-label="Navegacion principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Skins</a>
+                <a href="#vender">Vender</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#rifas">Rifas</a>
+            </div> 
+
+            <div class="acciones">
+                <select id="moneda" aria-label="Elegir moneda">
+                    <option value="ARS">ARS</option>
+                    <option value="USD">USD</option>
+                </select>
+                
+                <button id="abrir-cart-btn" class="btn-carrito-nav" aria-label="Abrir carrito">
+                    🛒 <span id="contador-cart">0</span>
+                </button>
+
+                <a class="btn-header" href="https://www.instagram.com/deividstoree/" target="_blank" rel="noopener">
+                    Instagram
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-contenido">
+            <p class="etiqueta">Compra y venta de skins CS2</p>
+            <h1>Tu store de confianza.</h1>
+            <p class="hero-texto">
+                Más de <strong>5 años comprando y vendiendo skins</strong>, con más de
+                <strong>10.000 transacciones realizadas</strong>, brindando siempre los mejores precios
+                y la máxima seguridad en cada operación.
+            </p>
+
+            <div class="beneficios">
+                <span>🔒 Seguridad garantizada.</span>
+                <span>💰 Los mejores precios del mercado.</span>
+                <span>🕒 Atención personalizada las 24 horas del día.</span>
+            </div>
+
+            <p class="cierre-hero">
+                Comprá y vendé con confianza. Elegí <strong>DEIVIDSTORE</strong>.
+            </p>
+
+            <div class="hero-acciones">
+                <a href="#productos" class="btn btn-principal">Ver skins</a>
+                <a href="#vender" class="btn btn-secundario">Quiero vender</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="categorias-wrap" aria-label="Categorias de skins">
+        <div class="categorias" id="categorias">
+            <button type="button" data-category="cuchillos">
+                <img class="categoria-icono" src="img/cuchillos.svg" alt="" aria-hidden="true">
+                Cuchillos
+            </button>
+            <button type="button" data-category="guantes">
+                <img class="categoria-icono" src="img/guantes.svg" alt="" aria-hidden="true">
+                Guantes
+            </button>
+            <button type="button" data-category="rifles">
+                <img class="categoria-icono" src="img/rifles.svg" alt="" aria-hidden="true">
+                Rifles
+            </button>
+            <button type="button" data-category="pistolas">
+                <img class="categoria-icono" src="img/pistolas.svg" alt="" aria-hidden="true">
+                Pistolas
+            </button>
+            <button type="button" data-category="subfusiles">
+                <img class="categoria-icono" src="img/subfusiles.svg" alt="" aria-hidden="true">
+                Subfusiles
+            </button>
+            <button type="button" data-category="pesadas">
+                <img class="categoria-icono" src="img/pesadas.svg" alt="" aria-hidden="true">
+                Pesadas
+            </button>
+            <button type="button" data-category="agentes">
+                <img class="categoria-icono" src="img/agentes.svg" alt="" aria-hidden="true">
+                Agentes
+            </button>
+            <button type="button" data-category="kits">
+                <img class="categoria-icono" src="img/kits.svg" alt="" aria-hidden="true">
+                Kits
+            </button>
+            <button type="button" data-category="pines">
+                <img class="categoria-icono" src="img/pines.svg" alt="" aria-hidden="true">
+                Pines
+            </button>
+        </div>
+    </section>
+
+    <main class="layout">
+        <aside class="filtros" aria-label="Filtros de busqueda">
+            <h2>Filtros</h2>
+
+            <label for="buscar">Buscar skin</label>
+            <input type="text" id="buscar" placeholder="AK-47, Glock, Skeleton...">
+
+            <label for="precio-min">Precio desde</label>
+            <input type="number" id="precio-min" min="0" placeholder="0">
+
+            <label for="precio-max">Precio hasta</label>
+            <input type="number" id="precio-max" min="0" placeholder="Sin limite">
+
+            <label for="ordenar">Ordenar</label>
+            <select id="ordenar">
+                <option value="destacados">Destacados</option>
+                <option value="mayor">Mayor precio</option>
+                <option value="menor">Menor precio</option>
+                <option value="nombre">Nombre A-Z</option>
+            </select>
+
+            <span class="label-grupo">Desgaste</span>
+            <div class="desgaste" id="desgaste">
+                <button type="button" data-wear="todos" class="activo">Todos</button>
+                <button type="button" data-wear="FN">FN</button>
+                <button type="button" data-wear="MW">MW</button>
+                <button type="button" data-wear="FT">FT</button>
+                <button type="button" data-wear="WW">WW</button>
+                <button type="button" data-wear="BS">BS</button>
+            </div>
+        </aside>
+
+        <section class="catalogo" id="productos">
+            <div class="catalogo-header">
+                <div>
+                    <p class="etiqueta">Stock disponible</p>
+                    <h2>Skins destacadas</h2>
+                </div>
+                <p id="contador-productos">0 productos</p>
+            </div>
+
+            <div class="productos" id="lista-productos"></div>
+
+            <div id="paginacion" class="paginacion-wrap"></div>
+        </section>
+    </main>
+
+    <section class="vender" id="vender">
+        <div>
+            <p class="etiqueta">🚀 VENTA RÁPIDA</p>
+            <h2>Tambien compramos tus skins al mejor precio</h2>
+            <p>
+                Envia tu tradelink por instagram.<br>
+                
+💰 Compramos tus skins al mejor precio.
+
+🔄 Tomamos tus skins para upgrade y te ayudamos a mejorar tu inventario.
+
+🎯 Conseguimos cualquier skin por encargo, al mejor precio del mercado.
+            </p>
+        </div>
+        <a class="btn btn-principal" href="https://www.instagram.com/direct/t/17843303906282727/" target="_blank" rel="noopener">
+            Cotizar por Instagram
+        </a>
+    </section>
+
+    <section id="rifas" class="rifas-section">
+        <div class="rifas-contenedor">
+            <h2 class="rifas-titulo">🎯 RIFA DEL MOMENTO 🎯</h2>
+            
+            <div id="contenido-rifa" class="rifa-card">
+                <p class="cargando">Cargando sorteo activo...</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacto">
+        <p>Deivid Store CS2</p>
+        
+        <a href="https://www.instagram.com/deividstoree/" target="_blank" rel="noopener">
+            instagram.com/deividstoree
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61556796931245" target="_blank" rel="noopener">
+            facebook.com/DeividStore
+        </a>
+    </footer>
+    
+    <div id="cart-panel" class="cart-panel">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button id="cerrar-cart-btn" class="close-cart">&times;</button>
+        </div>
+        
+        <div id="cart-items" class="cart-items"></div>
+
+        <div class="cart-footer">
+            <div class="trade-link-container">
+                <label for="trade-link-input">Tu Steam Trade Link:</label>
+                <input type="text" id="trade-link-input" placeholder="https://steamcommunity.com/tradeoffer/new/...">
+                <a href="https://steamcommunity.com/my/tradeoffers/privacy#trade_offers" target="_blank" class="steam-helper-link">
+                    🔗 ¿Dónde encuentro mi Trade Link?
+                </a>
+            </div>
+            
+            <div class="cart-total-box">
+                <span>Total:</span>
+                <span id="cart-total-precio">$0</span>
+            </div>
+            
+            <button id="finalizar-compra-btn" class="btn btn-principal" style="width: 100%; margin-top: 15px;">
+                Finalizar Pedido por Instagram
+            </button>
+        </div>
+    </div>
+    
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
