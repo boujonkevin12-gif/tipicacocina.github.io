@@ -1,230 +1,279 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deivid Store CS2</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Típica Cocina</title>
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header class="header">
-        <nav class="nav">
-            <a class="brand" href="#inicio" aria-label="Ir al inicio">
-                <img src="logo.jpeg" alt="Logo de Deivid Store">
-                <span>DEIVID STORE</span>
-            </a>
 
-            <div class="menu" aria-label="Navegacion principal">
-                <a href="#inicio">Inicio</a>
-                <a href="#productos">Skins</a>
-                <a href="#vender">Vender</a>
-                <a href="#contacto">Contacto</a>
-                <a href="#rifas">Rifas</a>
-            </div> 
+<header>
 
-            <div class="acciones">
-                <select id="moneda" aria-label="Elegir moneda">
-                    <option value="ARS">ARS</option>
-                    <option value="USD">USD</option>
-                </select>
-                
-                <button id="abrir-cart-btn" class="btn-carrito-nav" aria-label="Abrir carrito">
-                    🛒 <span id="contador-cart">0</span>
-                </button>
+<img src="logo.png" class="logo">
 
-                <a class="btn-header" href="https://www.instagram.com/deividstoree/" target="_blank" rel="noopener">
-                    Instagram
-                </a>
-            </div>
-        </nav>
-    </header>
+<h1>Típica Cocina</h1>
 
-    <section class="hero" id="inicio">
-        <div class="hero-contenido">
-            <p class="etiqueta">Compra y venta de skins CS2</p>
-            <h1>Tu store de confianza.</h1>
-            <p class="hero-texto">
-                Más de <strong>5 años comprando y vendiendo skins</strong>, con más de
-                <strong>10.000 transacciones realizadas</strong>, brindando siempre los mejores precios
-                y la máxima seguridad en cada operación.
-            </p>
+<p>Pedidos Online</p>
 
-            <div class="beneficios">
-                <span>🔒 Seguridad garantizada.</span>
-                <span>💰 Los mejores precios del mercado.</span>
-                <span>🕒 Atención personalizada las 24 horas del día.</span>
-            </div>
+</header>
 
-            <p class="cierre-hero">
-                Comprá y vendé con confianza. Elegí <strong>DEIVIDSTORE</strong>.
-            </p>
+<div class="contenedor">
 
-            <div class="hero-acciones">
-                <a href="#productos" class="btn btn-principal">Ver skins</a>
-                <a href="#vender" class="btn btn-secundario">Quiero vender</a>
-            </div>
-        </div>
-    </section>
+<section class="productos">
 
-    <section class="categorias-wrap" aria-label="Categorias de skins">
-        <div class="categorias" id="categorias">
-            <button type="button" data-category="cuchillos">
-                <img class="categoria-icono" src="img/cuchillos.svg" alt="" aria-hidden="true">
-                Cuchillos
-            </button>
-            <button type="button" data-category="guantes">
-                <img class="categoria-icono" src="img/guantes.svg" alt="" aria-hidden="true">
-                Guantes
-            </button>
-            <button type="button" data-category="rifles">
-                <img class="categoria-icono" src="img/rifles.svg" alt="" aria-hidden="true">
-                Rifles
-            </button>
-            <button type="button" data-category="pistolas">
-                <img class="categoria-icono" src="img/pistolas.svg" alt="" aria-hidden="true">
-                Pistolas
-            </button>
-            <button type="button" data-category="subfusiles">
-                <img class="categoria-icono" src="img/subfusiles.svg" alt="" aria-hidden="true">
-                Subfusiles
-            </button>
-            <button type="button" data-category="pesadas">
-                <img class="categoria-icono" src="img/pesadas.svg" alt="" aria-hidden="true">
-                Pesadas
-            </button>
-            <button type="button" data-category="agentes">
-                <img class="categoria-icono" src="img/agentes.svg" alt="" aria-hidden="true">
-                Agentes
-            </button>
-            <button type="button" data-category="kits">
-                <img class="categoria-icono" src="img/kits.svg" alt="" aria-hidden="true">
-                Kits
-            </button>
-            <button type="button" data-category="pines">
-                <img class="categoria-icono" src="img/pines.svg" alt="" aria-hidden="true">
-                Pines
-            </button>
-        </div>
-    </section>
+<h2>Milanesas al Plato</h2>
 
-    <main class="layout">
-        <aside class="filtros" aria-label="Filtros de busqueda">
-            <h2>Filtros</h2>
+<div class="grid-productos">
 
-            <label for="buscar">Buscar skin</label>
-            <input type="text" id="buscar" placeholder="AK-47, Glock, Skeleton...">
+<div class="card">
+<img src="img/jyq.jpeg">
 
-            <label for="precio-min">Precio desde</label>
-            <input type="number" id="precio-min" min="0" placeholder="0">
+<div class="info">
+<h3>Milanesa Jamón y Queso</h3>
+<p class="descripcion"
+>Salsa de tomate, jamon y queso (incluye papas)
+</p>
 
-            <label for="precio-max">Precio hasta</label>
-            <input type="number" id="precio-max" min="0" placeholder="Sin limite">
+<div class="opciones">
+<select class="tipo">
+<option>Pollo</option>
+<option>Carne</option>
+</select>
 
-            <label for="ordenar">Ordenar</label>
-            <select id="ordenar">
-                <option value="destacados">Destacados</option>
-                <option value="mayor">Mayor precio</option>
-                <option value="menor">Menor precio</option>
-                <option value="nombre">Nombre A-Z</option>
-            </select>
+<select class="personas">
+<option>1 Persona</option>
+<option>2 Personas</option>
+<option>4 Personas</option>
+</select>
+</div>
 
-            <span class="label-grupo">Desgaste</span>
-            <div class="desgaste" id="desgaste">
-                <button type="button" data-wear="todos" class="activo">Todos</button>
-                <button type="button" data-wear="FN">FN</button>
-                <button type="button" data-wear="MW">MW</button>
-                <button type="button" data-wear="FT">FT</button>
-                <button type="button" data-wear="WW">WW</button>
-                <button type="button" data-wear="BS">BS</button>
-            </div>
-        </aside>
+<button onclick="agregarPedido('Milanesa Jamón y Queso', this)">
+Agregar
+</button>
+</div>
+</div>
 
-        <section class="catalogo" id="productos">
-            <div class="catalogo-header">
-                <div>
-                    <p class="etiqueta">Stock disponible</p>
-                    <h2>Skins destacadas</h2>
-                </div>
-                <p id="contador-productos">0 productos</p>
-            </div>
+<div class="card">
+<img src="img/milabacon.jpg">
 
-            <div class="productos" id="lista-productos"></div>
+<div class="info">
+<h3>Milanesa Bacon</h3>
+<p class="descripcion"
+>cheddar, bacon y verdeo (incluye papas)
+</p>
 
-            <div id="paginacion" class="paginacion-wrap"></div>
-        </section>
-    </main>
+<div class="opciones">
+<select class="tipo">
+<option>Pollo</option>
+<option>Carne</option>
+</select>
 
-    <section class="vender" id="vender">
-        <div>
-            <p class="etiqueta">🚀 VENTA RÁPIDA</p>
-            <h2>Tambien compramos tus skins al mejor precio</h2>
-            <p>
-                Envia tu tradelink por instagram.<br>
-                
-💰 Compramos tus skins al mejor precio.
+<select class="personas">
+<option>1 Persona</option>
+<option>2 Personas</option>
+<option>4 Personas</option>
+</select>
+</div>
 
-🔄 Tomamos tus skins para upgrade y te ayudamos a mejorar tu inventario.
+<button onclick="agregarPedido('Milanesa Bacon', this)">
+Agregar
+</button>
+</div>
+</div>
 
-🎯 Conseguimos cualquier skin por encargo, al mejor precio del mercado.
-            </p>
-        </div>
-        <a class="btn btn-principal" href="https://www.instagram.com/direct/t/17843303906282727/" target="_blank" rel="noopener">
-            Cotizar por Instagram
-        </a>
-    </section>
+<div class="card">
+<img src="img/milanesaacaballo.jpg">
 
-    <section id="rifas" class="rifas-section">
-        <div class="rifas-contenedor">
-            <h2 class="rifas-titulo">🎯 RIFA DEL MOMENTO 🎯</h2>
-            
-            <div id="contenido-rifa" class="rifa-card">
-                <p class="cargando">Cargando sorteo activo...</p>
-            </div>
-        </div>
-    </section>
+<div class="info">
+<h3>Milanesa a Caballo</h3>
+<p class="descripcion">
+Salsa de tomate, jamon, queso y huevo frito (incluye papas)
+</p>
 
-    <footer class="footer" id="contacto">
-        <p>Deivid Store CS2</p>
-        
-        <a href="https://www.instagram.com/deividstoree/" target="_blank" rel="noopener">
-            instagram.com/deividstoree
-        </a>
+<div class="opciones">
+<select class="tipo">
+<option>Pollo</option>
+<option>Carne</option>
+</select>
 
-        <a href="https://www.facebook.com/profile.php?id=61556796931245" target="_blank" rel="noopener">
-            facebook.com/DeividStore
-        </a>
-    </footer>
-    
-    <div id="cart-panel" class="cart-panel">
-        <div class="cart-header">
-            <h3>Tu Carrito</h3>
-            <button id="cerrar-cart-btn" class="close-cart">&times;</button>
-        </div>
-        
-        <div id="cart-items" class="cart-items"></div>
+<select class="personas">
+<option>1 Persona</option>
+<option>2 Personas</option>
+<option>4 Personas</option>
+</select>
+</div>
 
-        <div class="cart-footer">
-            <div class="trade-link-container">
-                <label for="trade-link-input">Tu Steam Trade Link:</label>
-                <input type="text" id="trade-link-input" placeholder="https://steamcommunity.com/tradeoffer/new/...">
-                <a href="https://steamcommunity.com/my/tradeoffers/privacy#trade_offers" target="_blank" class="steam-helper-link">
-                    🔗 ¿Dónde encuentro mi Trade Link?
-                </a>
-            </div>
-            
-            <div class="cart-total-box">
-                <span>Total:</span>
-                <span id="cart-total-precio">$0</span>
-            </div>
-            
-            <button id="finalizar-compra-btn" class="btn btn-principal" style="width: 100%; margin-top: 15px;">
-                Finalizar Pedido por Instagram
-            </button>
-        </div>
+<button onclick="agregarPedido('Milanesa a Caballo', this)">
+Agregar
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="img/napolitana.jpeg">
+
+<div class="info">
+<h3>Milanesa Napolitana</h3>
+<p class="descripcion">
+    Salsa de tomate, jamon, queso, tomate (incluye papas)
+
+</p>
+
+<div class="opciones">
+<select class="tipo">
+<option>Pollo</option>
+<option>Carne</option>
+</select>
+
+<select class="personas">
+<option>1 Persona</option>
+<option>2 Personas</option>
+<option>4 Personas</option>
+</select>
+</div>
+
+<button onclick="agregarPedido('Milanesa Napolitana', this)">
+Agregar
+</button>
+</div>
+</div>
+
+<div class="card">
+<img src="img/bacon.jpeg">
+
+<div class="info">
+<h3>Milanesa de la Casa</h3>
+<p class="descripcion"
+>Salsa de tomate, jamón,queso, huevo frito,baccon (incluye papas)
+</p>
+
+<div class="opciones">
+<select class="tipo">
+<option>Pollo</option>
+<option>Carne</option>
+</select>
+
+<select class="personas">
+<option>1 Persona</option>
+<option>2 Personas</option>
+<option>4 Personas</option>
+</select>
+</div>
+
+<button onclick="agregarPedido('Milanesa de la Casa', this)">
+Agregar
+</button>
+</div>
+</div>
+
+</div>
+
+<h2>Papas Fritas</h2>
+
+<div class="grid-productos">
+
+<div class="card">
+    <img src="img/papas comun.jpg">
+
+    <div class="info">
+        <h3>Papas Fritas Común</h3>
+
+        <p class="descripcion">
+            Papas fritas clásicas.
+        </p>
+
+        <button onclick="agregarPapas('Papas Fritas Común')">
+            Agregar
+        </button>
     </div>
-    
-    <div id="cart-overlay" class="cart-overlay"></div>
+</div>
 
-    <script src="script.js"></script>
+<div class="card">
+    <img src="img/papas con chedddar.jpg">
+
+    <div class="info">
+        <h3>Papas Fritas Cheddar</h3>
+
+        <p class="descripcion">
+            Papas fritas con cheddar.
+        </p>
+
+        <button onclick="agregarPapas('Papas Fritas Cheddar')">
+            Agregar
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="img/cheddar y bacon.jpg">
+
+    <div class="info">
+        <h3>Papas Fritas Bacon</h3>
+
+        <p class="descripcion">
+            Cheddar, cebolla de verdeo y bacon.
+        </p>
+
+        <button onclick="agregarPapas('Papas Fritas Bacon')">
+            Agregar
+        </button>
+    </div>
+</div>
+
+<div class="card">
+    <img src="img/huevofrito.jpg">
+
+    <div class="info">
+        <h3>Papas Fritas a Caballo</h3>
+
+        <p class="descripcion">
+            Huevo frito, bacon y cebolla de verdeo.
+        </p>
+
+        <button onclick="agregarPapas('Papas Fritas a Caballo')">
+            Agregar
+        </button>
+    </div>
+</div>
+
+</div>
+
+</section>
+
+<aside class="carrito">
+
+<div class="carrito-header">
+<h2>Tu Pedido</h2>
+<span id="cart-count">0</span>
+</div>
+
+<ul id="listaPedido"></ul>
+
+<div class="total-box">
+<h3>Total</h3>
+<span id="total">$ 0</span>
+</div>
+
+<div class="carrito-acciones">
+<button class="wsp" onclick="enviarWhatsApp()">
+Enviar Pedido
+</button>
+<button class="vaciar" onclick="vaciarCarrito()">
+Vaciar
+</button>
+</div>
+
+</aside>
+
+<div class="toast" id="toast"></div>
+
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
